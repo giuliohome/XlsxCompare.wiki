@@ -1,6 +1,6 @@
 # Library usage
 
-The library is developer in F# 4.6 and its usage is shown in the [Script.fsx](https://bitbucket.org/giuliohome2015/xlsxcompare/src/master/Script.fsx)
+The library is developer in F# 4.6 and its usage is shown in the [Script.fsx](https://github.com/giuliohome/XlsxCompare/blob/master/Script.fsx)
 
 ## Initialization
 
@@ -39,6 +39,6 @@ For the next imports the assumptions are
 ## Producing the LogBook
 
 Two output formats: a sequence for embedded usage and a file `.xlsx` for a standalone utility.
-See the [test for log changes](https://bitbucket.org/giuliohome2015/xlsxcompare/src/master/Test%20produce%20log.fsx)
+See the [test for log changes](https://github.com/giuliohome/XlsxCompare/blob/master/Test%20produce%20log.fsx)
 
 Have fun!
